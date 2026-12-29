@@ -288,15 +288,26 @@ scripts/
 
 ---
 
-## 🙏 致谢
+## 🙏 致谢与协议（署名）
 
-本库收录的脚本与模块均来自以下原作者，感谢他们的辛苦付出：
+本库收录的脚本均来自以下原作者，感谢他们的辛苦付出，版权归原作者所有：
 
-[Jackie（Honye）](https://github.com/Honye)、[StarYunLee](https://github.com/StarYunLee)、[MolTau9527](https://github.com/MolTau9527)、[Kristen（iam-Kristen）](https://github.com/iam-Kristen)、001（001ProMax）、sssLucasss、CookiePie、MaYIHEI、thomfang、vcncv、xcheam、Scripting Agent、[ScriptingApp](https://github.com/ScriptingApp)
+| 头像 | 作者 | 上游 | 协议 |
+|---|---|---|---|
+| <img src="https://github.com/Honye.png?size=64" width="32" height="32" alt="Honye"> | [Jackie（Honye）](https://github.com/Honye) | [Honye/scripting-scripts](https://github.com/Honye/scripting-scripts) | 无开源协议 |
+| <img src="https://github.com/StarYunLee.png?size=64" width="32" height="32" alt="StarYunLee"> | [StarYunLee](https://github.com/StarYunLee) | [StarYunLee/Scripting](https://github.com/StarYunLee/Scripting) | MIT |
+| <img src="https://github.com/MolTau9527.png?size=64" width="32" height="32" alt="MolTau9527"> | [MolTau9527](https://github.com/MolTau9527) | [MolTau9527/Scripting-Tools](https://github.com/MolTau9527/Scripting-Tools) | MIT（上游 README 声明） |
+| <img src="https://github.com/iam-Kristen.png?size=64" width="32" height="32" alt="iam-Kristen"> | [Kristen（iam-Kristen）](https://github.com/iam-Kristen) | [iam-Kristen/Scripting](https://github.com/iam-Kristen/Scripting) | 无开源协议 |
+| <img src="https://github.com/xcheam.png?size=64" width="32" height="32" alt="xcheam"> | [xcheam](https://github.com/xcheam) | [xcheam/scripting](https://github.com/xcheam/scripting) | 无开源协议 |
+| <img src="https://github.com/ScriptingApp.png?size=64" width="32" height="32" alt="ScriptingApp"> | [ScriptingApp](https://github.com/ScriptingApp) | [ScriptingApp/ScriptingApp.github.io](https://github.com/ScriptingApp/ScriptingApp.github.io) | MIT（官方文档仓） |
+
+- **MIT 部分**：StarYunLee 的脚本（AI Usage、GitHub Stars、Icon Library、Itemory、Surge Metrics）与 MolTau9527 的脚本（WallpaperWidget、qBitHelper、智慧交通、Live In Earnest、Scripting Store）按 MIT 协议发布，协议全文与版权声明见 [LICENSES](./LICENSES) 目录；转载分发须保留版权声明。
+- Honye、iam-Kristen、xcheam 的脚本上游未发布开源协议，权利归原作者，仅供个人使用。
+- 尚未核实出处的作者名（001ProMax、sssLucasss、CookiePie、MaYIHEI、thomfang、vcncv、Scripting Agent 等）及 14 个未对上上游的脚本（App Store Region、App多区价格查询、Border Beam、Cloudflare Panel、Codex Panel、Colorful Clouds、Gist、IconShelf、Iconset Helper、Loon Panel、RSS、Video to Live Photo、万年历、寒霜注入工具 2），出处核实后补署名。
 
 ## ⚠️ 免责声明
 
-本库仅供个人学习交流使用，所有脚本与模块的版权归原作者所有；禁止转载、搬运、镜像、二次分发与商用；禁止去除原作者信息；如有侵权请通过 Telegram 私聊机器人 [@ccccccccoBot](https://t.me/ccccccccoBot) 联系删除。
+本库仅供个人学习交流使用；MIT 协议脚本按 MIT 条款使用（见 LICENSES 目录），其余脚本版权归原作者所有、禁止转载、搬运、镜像、二次分发与商用；禁止去除原作者信息；如有侵权请通过 Telegram 私聊机器人 [@ccccccccoBot](https://t.me/ccccccccoBot) 联系删除。
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&text=Scripting%20%E8%84%9A%E6%9C%AC&fontSize=24&fontColor=ffffff)
 
