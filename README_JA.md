@@ -288,11 +288,23 @@ scripts/
 
 ---
 
-## 🙏 謝辞
+## 🙏 謝辞とライセンス（クレジット）
 
-本リポジトリに収録されているスクリプトとモジュールは、以下の原作者によるものです。ご尽力に感謝します：
+本ライブラリに収録されているスクリプトはすべて以下の原作者によるものです。ご尽力に感謝し、著作権は原作者に帰属します：
 
-[Jackie（Honye）](https://github.com/Honye)、[StarYunLee](https://github.com/StarYunLee)、[MolTau9527](https://github.com/MolTau9527)、[Kristen（iam-Kristen）](https://github.com/iam-Kristen)、001（001ProMax）、sssLucasss、CookiePie、MaYIHEI、thomfang、vcncv、xcheam、Scripting Agent、[ScriptingApp](https://github.com/ScriptingApp)
+| アバター | 作者 | アップストリーム | ライセンス |
+|---|---|---|---|
+| <img src="https://github.com/Honye.png?size=64" width="32" height="32" alt="Honye"> | [Jackie（Honye）](https://github.com/Honye) | [Honye/scripting-scripts](https://github.com/Honye/scripting-scripts) | オープンソースライセンスなし |
+| <img src="https://github.com/StarYunLee.png?size=64" width="32" height="32" alt="StarYunLee"> | [StarYunLee](https://github.com/StarYunLee) | [StarYunLee/Scripting](https://github.com/StarYunLee/Scripting) | MIT |
+| <img src="https://github.com/MolTau9527.png?size=64" width="32" height="32" alt="MolTau9527"> | [MolTau9527](https://github.com/MolTau9527) | [MolTau9527/Scripting-Tools](https://github.com/MolTau9527/Scripting-Tools) | MIT（アップストリームの README に明記） |
+| <img src="https://github.com/iam-Kristen.png?size=64" width="32" height="32" alt="iam-Kristen"> | [Kristen（iam-Kristen）](https://github.com/iam-Kristen) | [iam-Kristen/Scripting](https://github.com/iam-Kristen/Scripting) | オープンソースライセンスなし |
+| <img src="https://github.com/xcheam.png?size=64" width="32" height="32" alt="xcheam"> | [xcheam](https://github.com/xcheam) | [xcheam/scripting](https://github.com/xcheam/scripting) | オープンソースライセンスなし |
+| <img src="https://github.com/ScriptingApp.png?size=64" width="32" height="32" alt="ScriptingApp"> | [ScriptingApp](https://github.com/ScriptingApp) | [ScriptingApp/ScriptingApp.github.io](https://github.com/ScriptingApp/ScriptingApp.github.io) | MIT（公式ドキュメントリポジトリ） |
+
+- **MIT ライセンス部分**：StarYunLee のスクリプト（AI Usage、GitHub Stars、Icon Library、Itemory、Surge Metrics）と MolTau9527 のスクリプト（WallpaperWidget、qBitHelper、智慧交通、Live In Earnest、Scripting Store）は MIT ライセンスで公開されています。ライセンス全文と著作権表示は [LICENSES](./LICENSES) ディレクトリをご覧ください。転載・配布の際は著作権表示を保持してください。
+- Honye、iam-Kristen、xcheam のスクリプトは、アップストリームでオープンソースライセンスが公開されておらず、権利は原作者に帰属し、個人利用のみに限ります。
+- まだ出所が確認できていない作者名（001ProMax、sssLucasss、CookiePie、MaYIHEI、thomfang、vcncv、Scripting Agent など）およびアップストリームが特定できていない14本のスクリプト（App Store Region、App多区价格查询、Border Beam、Cloudflare Panel、Codex Panel、Colorful Clouds、Gist、IconShelf、Iconset Helper、Loon Panel、RSS、Video to Live Photo、万年历、寒霜注入工具 2）については、出所を確認次第、クレジットを追加します。
+
 
 ## ⚠️ 免責事項
 

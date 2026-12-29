@@ -288,11 +288,23 @@ Her betik klasörü tam kaynak kodu içerir (script.json, index.tsx, widget.tsx,
 
 ---
 
-## 🙏 Teşekkürler
+## 🙏 Teşekkürler ve Lisans (Atıf)
 
-Bu depodaki tüm komut dosyaları ve modüller aşağıdaki orijinal yazarlara aittir. Emekleriniz için teşekkürler：
+Bu kitaplıkta yer alan betiklerin tümü aşağıdaki orijinal yazarlara aittir. Emekleri için teşekkür ederiz; telif hakları orijinal yazarlara aittir:
 
-[Jackie（Honye）](https://github.com/Honye)、[StarYunLee](https://github.com/StarYunLee)、[MolTau9527](https://github.com/MolTau9527)、[Kristen（iam-Kristen）](https://github.com/iam-Kristen)、001（001ProMax）、sssLucasss、CookiePie、MaYIHEI、thomfang、vcncv、xcheam、Scripting Agent、[ScriptingApp](https://github.com/ScriptingApp)
+| Avatar | Yazar | Kaynak (Upstream) | Lisans |
+|---|---|---|---|
+| <img src="https://github.com/Honye.png?size=64" width="32" height="32" alt="Honye"> | [Jackie（Honye）](https://github.com/Honye) | [Honye/scripting-scripts](https://github.com/Honye/scripting-scripts) | Açık kaynak lisansı yok |
+| <img src="https://github.com/StarYunLee.png?size=64" width="32" height="32" alt="StarYunLee"> | [StarYunLee](https://github.com/StarYunLee) | [StarYunLee/Scripting](https://github.com/StarYunLee/Scripting) | MIT |
+| <img src="https://github.com/MolTau9527.png?size=64" width="32" height="32" alt="MolTau9527"> | [MolTau9527](https://github.com/MolTau9527) | [MolTau9527/Scripting-Tools](https://github.com/MolTau9527/Scripting-Tools) | MIT (kaynak deponun README dosyasında belirtilmiştir) |
+| <img src="https://github.com/iam-Kristen.png?size=64" width="32" height="32" alt="iam-Kristen"> | [Kristen（iam-Kristen）](https://github.com/iam-Kristen) | [iam-Kristen/Scripting](https://github.com/iam-Kristen/Scripting) | Açık kaynak lisansı yok |
+| <img src="https://github.com/xcheam.png?size=64" width="32" height="32" alt="xcheam"> | [xcheam](https://github.com/xcheam) | [xcheam/scripting](https://github.com/xcheam/scripting) | Açık kaynak lisansı yok |
+| <img src="https://github.com/ScriptingApp.png?size=64" width="32" height="32" alt="ScriptingApp"> | [ScriptingApp](https://github.com/ScriptingApp) | [ScriptingApp/ScriptingApp.github.io](https://github.com/ScriptingApp/ScriptingApp.github.io) | MIT (resmî dokümantasyon deposu) |
+
+- **MIT lisanslı kısımlar**: StarYunLee'nin betikleri (AI Usage, GitHub Stars, Icon Library, Itemory, Surge Metrics) ve MolTau9527'nin betikleri (WallpaperWidget, qBitHelper, 智慧交通, Live In Earnest, Scripting Store) MIT Lisansı ile yayımlanmıştır. Lisansın tam metni ve telif hakkı bildirimleri için [LICENSES](./LICENSES) dizinine bakın; yeniden paylaşırken veya dağıtırken telif hakkı bildirimleri korunmalıdır.
+- Honye, iam-Kristen ve xcheam'ın betiklerinin kaynak depolarında açık kaynak lisansı yayımlanmamıştır; haklar orijinal yazarlara aittir ve yalnızca kişisel kullanım içindir.
+- Kaynağı henüz doğrulanmamış yazar adları (001ProMax, sssLucasss, CookiePie, MaYIHEI, thomfang, vcncv, Scripting Agent vb.) ve kaynağı eşleştirilememiş 14 betik (App Store Region, App多区价格查询, Border Beam, Cloudflare Panel, Codex Panel, Colorful Clouds, Gist, IconShelf, Iconset Helper, Loon Panel, RSS, Video to Live Photo, 万年历, 寒霜注入工具 2) için, kaynakları doğrulandıktan sonra atıf eklenecektir.
+
 
 ## ⚠️ Sorumluluk Reddi
 

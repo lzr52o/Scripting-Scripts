@@ -288,11 +288,23 @@ scripts/
 
 ---
 
-## 🙏 감사
+## 🙏 감사 및 라이선스 (출처 표기)
 
-이 저장소에 수록된 스크립트와 모듈은 다음 원작자들의 것입니다. 수고에 감사드립니다：
+이 라이브러리에 수록된 스크립트는 모두 다음 원작자들의 작품입니다. 수고에 감사드리며, 저작권은 원작자에게 있습니다:
 
-[Jackie（Honye）](https://github.com/Honye)、[StarYunLee](https://github.com/StarYunLee)、[MolTau9527](https://github.com/MolTau9527)、[Kristen（iam-Kristen）](https://github.com/iam-Kristen)、001（001ProMax）、sssLucasss、CookiePie、MaYIHEI、thomfang、vcncv、xcheam、Scripting Agent、[ScriptingApp](https://github.com/ScriptingApp)
+| 아바타 | 저자 | 업스트림 | 라이선스 |
+|---|---|---|---|
+| <img src="https://github.com/Honye.png?size=64" width="32" height="32" alt="Honye"> | [Jackie（Honye）](https://github.com/Honye) | [Honye/scripting-scripts](https://github.com/Honye/scripting-scripts) | 오픈소스 라이선스 없음 |
+| <img src="https://github.com/StarYunLee.png?size=64" width="32" height="32" alt="StarYunLee"> | [StarYunLee](https://github.com/StarYunLee) | [StarYunLee/Scripting](https://github.com/StarYunLee/Scripting) | MIT |
+| <img src="https://github.com/MolTau9527.png?size=64" width="32" height="32" alt="MolTau9527"> | [MolTau9527](https://github.com/MolTau9527) | [MolTau9527/Scripting-Tools](https://github.com/MolTau9527/Scripting-Tools) | MIT (업스트림 README에 명시) |
+| <img src="https://github.com/iam-Kristen.png?size=64" width="32" height="32" alt="iam-Kristen"> | [Kristen（iam-Kristen）](https://github.com/iam-Kristen) | [iam-Kristen/Scripting](https://github.com/iam-Kristen/Scripting) | 오픈소스 라이선스 없음 |
+| <img src="https://github.com/xcheam.png?size=64" width="32" height="32" alt="xcheam"> | [xcheam](https://github.com/xcheam) | [xcheam/scripting](https://github.com/xcheam/scripting) | 오픈소스 라이선스 없음 |
+| <img src="https://github.com/ScriptingApp.png?size=64" width="32" height="32" alt="ScriptingApp"> | [ScriptingApp](https://github.com/ScriptingApp) | [ScriptingApp/ScriptingApp.github.io](https://github.com/ScriptingApp/ScriptingApp.github.io) | MIT (공식 문서 저장소) |
+
+- **MIT 라이선스 부분**: StarYunLee의 스크립트(AI Usage, GitHub Stars, Icon Library, Itemory, Surge Metrics)와 MolTau9527의 스크립트(WallpaperWidget, qBitHelper, 智慧交通, Live In Earnest, Scripting Store)는 MIT 라이선스로 배포됩니다. 라이선스 전문과 저작권 고지는 [LICENSES](./LICENSES) 디렉터리를 참조하세요. 전재·배포 시 저작권 고지를 유지해야 합니다.
+- Honye, iam-Kristen, xcheam의 스크립트는 업스트림에 오픈소스 라이선스가 공개되어 있지 않으며, 권리는 원작자에게 있고 개인 용도로만 사용할 수 있습니다.
+- 아직 출처가 확인되지 않은 저자명(001ProMax, sssLucasss, CookiePie, MaYIHEI, thomfang, vcncv, Scripting Agent 등)과 업스트림이 확인되지 않은 스크립트 14개(App Store Region, App多区价格查询, Border Beam, Cloudflare Panel, Codex Panel, Colorful Clouds, Gist, IconShelf, Iconset Helper, Loon Panel, RSS, Video to Live Photo, 万年历, 寒霜注入工具 2)는 출처가 확인되는 대로 출처 표기를 추가하겠습니다.
+
 
 ## ⚠️ 면책 조항
 

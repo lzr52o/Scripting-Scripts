@@ -288,11 +288,23 @@ Each script folder contains the complete source code (script.json, index.tsx, wi
 
 ---
 
-## 🙏 Acknowledgements
+## 🙏 Acknowledgements and License (Attribution)
 
-All scripts and modules in this repo are from the following original authors. Thank you for your hard work:
+All scripts included in this library come from the following original authors. Thank you for their hard work; copyright belongs to the original authors:
 
-[Jackie（Honye）](https://github.com/Honye)、[StarYunLee](https://github.com/StarYunLee)、[MolTau9527](https://github.com/MolTau9527)、[Kristen（iam-Kristen）](https://github.com/iam-Kristen)、001（001ProMax）、sssLucasss、CookiePie、MaYIHEI、thomfang、vcncv、xcheam、Scripting Agent、[ScriptingApp](https://github.com/ScriptingApp)
+| Avatar | Author | Upstream | License |
+|---|---|---|---|
+| <img src="https://github.com/Honye.png?size=64" width="32" height="32" alt="Honye"> | [Jackie（Honye）](https://github.com/Honye) | [Honye/scripting-scripts](https://github.com/Honye/scripting-scripts) | No open-source license |
+| <img src="https://github.com/StarYunLee.png?size=64" width="32" height="32" alt="StarYunLee"> | [StarYunLee](https://github.com/StarYunLee) | [StarYunLee/Scripting](https://github.com/StarYunLee/Scripting) | MIT |
+| <img src="https://github.com/MolTau9527.png?size=64" width="32" height="32" alt="MolTau9527"> | [MolTau9527](https://github.com/MolTau9527) | [MolTau9527/Scripting-Tools](https://github.com/MolTau9527/Scripting-Tools) | MIT (as stated in the upstream README) |
+| <img src="https://github.com/iam-Kristen.png?size=64" width="32" height="32" alt="iam-Kristen"> | [Kristen（iam-Kristen）](https://github.com/iam-Kristen) | [iam-Kristen/Scripting](https://github.com/iam-Kristen/Scripting) | No open-source license |
+| <img src="https://github.com/xcheam.png?size=64" width="32" height="32" alt="xcheam"> | [xcheam](https://github.com/xcheam) | [xcheam/scripting](https://github.com/xcheam/scripting) | No open-source license |
+| <img src="https://github.com/ScriptingApp.png?size=64" width="32" height="32" alt="ScriptingApp"> | [ScriptingApp](https://github.com/ScriptingApp) | [ScriptingApp/ScriptingApp.github.io](https://github.com/ScriptingApp/ScriptingApp.github.io) | MIT (official documentation repository) |
+
+- **MIT-licensed parts**: The scripts by StarYunLee (AI Usage, GitHub Stars, Icon Library, Itemory, Surge Metrics) and the scripts by MolTau9527 (WallpaperWidget, qBitHelper, 智慧交通, Live In Earnest, Scripting Store) are released under the MIT License. See the [LICENSES](./LICENSES) directory for the full license text and copyright notices; copyright notices must be retained when reposting or distributing.
+- The upstream repositories for the scripts by Honye, iam-Kristen, and xcheam have not published an open-source license; the rights belong to the original authors and the scripts are for personal use only.
+- Attribution will be added once the sources are verified for the author names whose origins have not yet been verified (001ProMax, sssLucasss, CookiePie, MaYIHEI, thomfang, vcncv, Scripting Agent, etc.) and the 14 scripts that have not been matched to an upstream source (App Store Region, App多区价格查询, Border Beam, Cloudflare Panel, Codex Panel, Colorful Clouds, Gist, IconShelf, Iconset Helper, Loon Panel, RSS, Video to Live Photo, 万年历, 寒霜注入工具 2).
+
 
 ## ⚠️ Disclaimer
 
